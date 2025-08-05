@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Portal - Success Junior Kings and Queens</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f9f9f9;
+            margin: 0;
+            padding: 20px;
+            color: #333;
+            animation: fadeIn 1s ease forwards;
+        }
+        
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .container {
+            max-width: 950px;
+            margin: auto;
+            background: #fff;
+            padding: 30px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.15);
+            border-radius: 12px;
+            animation: fadeIn 2s ease forwards;
+        }
+        
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 2px solid violet;
+            padding-bottom: 15px;
+            margin-bottom: 25px;
+        }
+        
+        .header h1 {
+            color: crimson;
+        }
+        
+        .logout-btn {
+            background: violet;
+            color: white;
+            padding: 10px 18px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 15px;
+            transition: background 0.3s;
+        }
+        
+        .logout-btn:hover {
+            background: darkviolet;
+        }
+        
+        .section {
+            margin-bottom: 30px;
+        }
+        
+        .section h2 {
+            color: violet;
+            margin-bottom: 10px;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 5px;
+        }
+        
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 15px;
+        }
+        
+        .info-item {
+            background: #f7f4fb;
+            padding: 15px;
+            border-radius: 8px;
+            transition: transform 0.3s;
+        }
+        
+        .info-item:hover {
+            transform: scale(1.02);
+        }
+        
+        .info-item strong {
+            display: block;
+            color: crimson;
+            margin-bottom: 5px;
+        }
+        
+        .progress-container {
+            background: #eee;
+            border-radius: 10px;
+            overflow: hidden;
+            height: 18px;
+            margin-top: 8px;
+        }
+        
+        .progress {
+            height: 100%;
+            background: crimson;
+            width: 0;
+            transition: width 1s ease;
+        }
+        
+        .achievements ul {
+            list-style: disc inside;
+            animation: fadeIn 2s ease;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Student Portal</h1>
+            <button class="logout-btn" onclick="logout()">Logout</button>
+        </div>
+
+        <div class="section">
+            <h2>Welcome, John Doe</h2>
+        </div>
+
+        <div class="section">
+            <h2>Student Information</h2>
+            <div class="info-grid">
+                <div class="info-item"><strong>Full Name</strong> John Doe</div>
+                <div class="info-item"><strong>Admission Number</strong> SKQ001</div>
+                <div class="info-item"><strong>Class</strong> Grade 5</div>
+                <div class="info-item"><strong>Section</strong> A</div>
+                <div class="info-item"><strong>Roll Number</strong> 15</div>
+                <div class="info-item"><strong>Date of Birth</strong> 2012-05-15</div>
+                <div class="info-item"><strong>Subjects</strong> 5</div>
+                <div class="info-item"><strong>Average Grade</strong> B+</div>
+                <div class="info-item"><strong>Attendance</strong> 94.4%</div>
+                <div class="info-item"><strong>Fee Balance</strong> KSh 15,000</div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Academic Performance</h2>
+            <div class="info-grid">
+                <div class="info-item">
+                    <strong>Mathematics - A (85/100)</strong>
+                    <div class="progress-container">
+                        <div class="progress" style="background: green; width: 85%;"></div>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <strong>English - B+ (78/100)</strong>
+                    <div class="progress-container">
+                        <div class="progress" style="background: #f39c12; width: 78%;"></div>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <strong>Science - A (92/100)</strong>
+                    <div class="progress-container">
+                        <div class="progress" style="background: green; width: 92%;"></div>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <strong>Social Studies - A- (80/100)</strong>
+                    <div class="progress-container">
+                        <div class="progress" style="background: #27ae60; width: 80%;"></div>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <strong>Kiswahili - B+ (75/100)</strong>
+                    <div class="progress-container">
+                        <div class="progress" style="background: #f39c12; width: 75%;"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Fee Information</h2>
+            <div class="info-grid">
+                <div class="info-item"><strong>Total Fees</strong> KSh 45,000</div>
+                <div class="info-item"><strong>Amount Paid</strong> KSh 30,000</div>
+                <div class="info-item"><strong>Balance</strong> KSh 15,000</div>
+                <div class="info-item">
+                    <strong>Payment Progress</strong>
+                    <div class="progress-container">
+                        <div class="progress" style="background: violet; width: 67%;"></div>
+                    </div>
+                </div>
+                <div class="info-item"><strong>Next Due Date</strong> 2024-08-15</div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Attendance Record</h2>
+            <div class="info-grid">
+                <div class="info-item"><strong>Days Present</strong> 85</div>
+                <div class="info-item"><strong>Days Absent</strong> 5</div>
+                <div class="info-item"><strong>Total Days</strong> 90</div>
+                <div class="info-item">
+                    <strong>Attendance %</strong> 94.4%
+                    <div class="progress-container">
+                        <div class="progress" style="background: #3498db; width: 94.4%;"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section achievements">
+            <h2>Achievements</h2>
+            <ul>
+                <li>Best Student in Mathematics - Term 2</li>
+                <li>Perfect Attendance Award - Term 1</li>
+                <li>Science Fair Winner 2024</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>Parent/Guardian Information</h2>
+            <div class="info-grid">
+                <div class="info-item"><strong>Parent Name</strong> Jane Doe</div>
+                <div class="info-item"><strong>Contact Number</strong> +254 123 456 789</div>
+                <div class="info-item"><strong>Address</strong> 123 Main Street, Nairobi</div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function logout() {
+            window.location.href = "student_login.htm";
+        }
+
+        // Animate progress bars after page load
+        window.onload = function() {
+            let bars = document.querySelectorAll('.progress');
+            bars.forEach(bar => {
+                let width = bar.style.width;
+                bar.style.width = '0';
+                setTimeout(() => {
+                    bar.style.width = width;
+                }, 100);
+            });
+        }
+    </script>
+</body>
+
+</html>
